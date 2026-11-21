@@ -28,7 +28,7 @@ FIXTURES = {
         {"when": "Sun 15:00", "home": "Hull City", "away": "Brighton & Hove Albion", "odds": (6.10, 4.50, 1.52)},
         {"when": "Sun 17:30", "home": "Liverpool", "away": "Manchester United", "odds": (1.78, 4.20, 4.10)},
     ],
-    "CH": [  # Sat 21 Nov 2026
+    "CH": [  # Sat 21 - Wed 25 Nov 2026
         {"when": "Sat 13:30", "home": "Millwall", "away": "Queens Park Rangers", "odds": (2.60, 3.35, 2.64)},
         {"when": "Sat 13:30", "home": "Southampton", "away": "Derby County", "odds": (1.38, 5.00, 7.30)},
         {"when": "Sat 13:30", "home": "Norwich City", "away": "Cardiff City", "odds": (1.77, 4.15, 4.00)},
@@ -40,6 +40,20 @@ FIXTURES = {
         {"when": "Sat 16:00", "home": "Swansea City", "away": "West Bromwich Albion", "odds": (2.60, 3.20, 2.77)},
         {"when": "Sat 16:00", "home": "Stoke City", "away": "Birmingham City", "odds": (2.95, 3.10, 2.50)},
         {"when": "Sat 16:00", "home": "Wolverhampton Wanderers", "away": "Charlton Athletic", "odds": (1.33, 5.20, 8.40)},
+        # Sun 22 - Wed 25 Nov 2026
+        {"when": "Sun 13:00", "home": "Burnley", "away": "Blackburn Rovers", "odds": (1.94, 3.60, 3.80)},
+        {"when": "Tue 20:45", "home": "Portsmouth", "away": "West Ham United", "odds": (4.10, 3.65, 1.85)},
+        {"when": "Tue 20:45", "home": "Charlton Athletic", "away": "Lincoln City", "odds": (2.70, 3.15, 2.70)},
+        {"when": "Tue 20:45", "home": "Cardiff City", "away": "Preston North End", "odds": (1.55, 4.55, 5.15)},
+        {"when": "Tue 20:45", "home": "Norwich City", "away": "Queens Park Rangers", "odds": (1.96, 3.65, 3.65)},
+        {"when": "Tue 20:45", "home": "Middlesbrough", "away": "Swansea City", "odds": (1.48, 4.50, 6.00)},
+        {"when": "Tue 20:45", "home": "Bristol City", "away": "Wrexham", "odds": (2.52, 3.20, 2.86)},
+        {"when": "Tue 20:45", "home": "Sheffield United", "away": "Southampton", "odds": (2.60, 3.50, 2.56)},
+        {"when": "Tue 21:00", "home": "Wolverhampton Wanderers", "away": "Derby County", "odds": (1.32, 5.25, 8.80)},
+        {"when": "Wed 20:45", "home": "Burnley", "away": "Birmingham City", "odds": (2.80, 3.40, 2.44)},
+        {"when": "Wed 20:45", "home": "Bolton Wanderers", "away": "West Bromwich Albion", "odds": (3.70, 3.50, 1.98)},
+        {"when": "Wed 20:45", "home": "Watford", "away": "Blackburn Rovers", "odds": (2.60, 3.25, 2.72)},
+        {"when": "Wed 21:00", "home": "Stoke City", "away": "Millwall", "odds": (2.38, 3.20, 3.10)},
     ],
     "L1": [  # Fri 20 - Sat 21 Nov 2026
         {"when": "Fri 21:00", "home": "Barnsley", "away": "Sheffield Wednesday", "odds": (3.00, 3.65, 2.16)},
