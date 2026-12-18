@@ -6,3 +6,6 @@ dist/
 .venv/
 .cache/
 reports/
+daily_picks/picks_*
+daily_picks/*_tables.json
+__pycache__/
