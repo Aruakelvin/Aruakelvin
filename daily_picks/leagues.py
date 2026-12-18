@@ -55,7 +55,7 @@ LEAGUES = {'England - Premier League': '47',
  'Spain - Segunda RFEF': '9138',
  'Norway - Eliteserien': '59',
  'Ecuador - Serie A': '246'}
-LEAGUES.update({'Wales - Cymru Premier': '116', 'Switzerland - Challenge League': '163', 'England - National League': '117',
+LEAGUES.update({'Wales - Cymru Premier': '116', 'Cyprus - 1st Division': '136', 'Switzerland - Challenge League': '163', 'England - National League': '117',
                 'Algeria - Ligue 1': '516', 'Israel - National League': '128'})
 
 ALIASES = {'Hapoel Acre': 'Hapoel Ironi Akko', 'SCR Pena Deportiva': 'Peña Dep. Santa Eulalia',
